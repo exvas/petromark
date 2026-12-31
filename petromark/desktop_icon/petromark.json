@@ -1,0 +1,19 @@
+{
+ "app": "petromark",
+ "creation": "2026-12-31 14:59:41.160509",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 20,
+ "label": "Petromark",
+ "link": "/desk/petromark",
+ "link_type": "External",
+ "logo_url": "/assets/petromark/images/desk-logo.svg",
+ "modified": "2026-12-31 14:59:41.160509",
+ "modified_by": "Administrator",
+ "name": "Petromark",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

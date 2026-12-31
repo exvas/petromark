@@ -9,6 +9,15 @@ app_color = "grey"
 app_email = "sammish.thundiyil@gmail.com"
 app_license = "MIT"
 
+add_to_apps_screen = [
+	{
+		"name": "petromark",
+		"logo": "/assets/petromark/images/desk-logo.svg",
+		"title": "Petromark",
+		"route": "/desk/petromark",
+	}
+]
+
 # Includes in <head>
 # ------------------
 
